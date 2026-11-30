@@ -1,15 +1,15 @@
 # Bonjour, je suis Salah Benrabah 👋
 
-🎓 Étudiant en **Master 1 Informatique** (parcours Systèmes Autonomes) à l'**Université d'Évry Paris-Saclay**
-🔎 Je recherche un **stage de 4 à 6 mois en Data Analyst / Data Science à partir d'avril 2027** (Île-de-France)
-📊 J'aime transformer des données brutes en indicateurs clairs et construire des IA qui prennent des décisions
+🎓 Étudiant en **Master 1 Informatique** (parcours Systèmes Autonomes) à l'**Université d'Évry Paris-Saclay**<br>
+🔎 Je recherche un **stage de 4 à 6 mois en Data Analyst / Data Science à partir d'avril 2027** (Île-de-France)<br>
+📊 J'aime transformer des données brutes en indicateurs clairs et construire des IA qui prennent des décisions<br>
 
 📫 benrabahsalah60@gmail.com · [LinkedIn](https://www.linkedin.com/in/salah-benrabah-450895301) · [Portfolio](https://bnrabahsalah.github.io/portfolio/)
 
 ## 🛠️ Compétences
 
-**Data & IA** : Python · SQL · PostgreSQL · Power BI · Excel · scikit-learn · NumPy · Matplotlib
-**Développement** : Java · C · C++ · JavaScript · TypeScript · HTML/CSS · FastAPI · Node.js
+**Data & IA** : Python · SQL · PostgreSQL · Power BI · Excel · scikit-learn · NumPy · Matplotlib<br>
+**Développement** : Java · C · C++ · JavaScript · TypeScript · HTML/CSS · FastAPI · Node.js<br>
 **Outils** : Git · GitHub Actions · Linux · VS Code
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
